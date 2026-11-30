@@ -51,7 +51,7 @@ class GboardPackageRenamePatchContractTest {
                 "改名時僅支援單一 APK 產物，不可搭配原套件名稱的 split APK。",
             patch.dependencies.single().description,
         )
-        assertEquals("com.google.android.inputmethod.latin", GBOARD_PACKAGE_NAME)
+        assertEquals("com.akshaykadam.pixelboard", GBOARD_PACKAGE_NAME)
         assertEquals(
             "dev.jason.com.google.android.inputmethod.latin",
             GBOARD_DEFAULT_PATCHED_PACKAGE_NAME,

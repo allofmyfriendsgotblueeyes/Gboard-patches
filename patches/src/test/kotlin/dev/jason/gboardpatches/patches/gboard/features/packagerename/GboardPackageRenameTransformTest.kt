@@ -264,7 +264,7 @@ class GboardPackageRenameTransformTest {
     fun `production display-name seam registers one allocated public string ID persistently`() {
         val publicFile = temporaryFolder.newFile("public.xml")
         publicFile.writeText("""
-            <resources package="com.google.android.inputmethod.latin" id="0x7f">
+            <resources package="com.akshaykadam.pixelboard" id="0x7f">
                 <public type="string" name="ime_name" id="0x7f140000"/>
                 <public type="string" name="other_name" id="0x7f140010"/>
                 <public type="drawable" name="existing_icon" id="0x7f080003"/>
@@ -373,7 +373,7 @@ class GboardPackageRenameTransformTest {
     fun `target package validation accepts android package names only`() {
         listOf(
             "com.example.keyboard", "com.touchtype.swiftkey", "a.b", "My.App_1.x9",
-            "com.google.android.inputmethod.latin",
+            "com.akshaykadam.pixelboard",
         ).forEach { assertTrue(it, isValidGboardPackageName(it)) }
         listOf(
             null, "", "single", "1com.example", "com..example", "com.example.", ".com.example",
@@ -974,7 +974,7 @@ class GboardPackageRenameTransformTest {
     }
 
     private companion object {
-        const val SOURCE_PACKAGE = "com.google.android.inputmethod.latin"
+        const val SOURCE_PACKAGE = "com.akshaykadam.pixelboard"
         const val FINAL_PACKAGE = "dev.jason.com.google.android.inputmethod.latin"
         const val DOUBLE_PREFIX = "dev.jason.dev.jason.com.google.android.inputmethod.latin"
         const val SETTINGS_ACTIVITY_CLASS =

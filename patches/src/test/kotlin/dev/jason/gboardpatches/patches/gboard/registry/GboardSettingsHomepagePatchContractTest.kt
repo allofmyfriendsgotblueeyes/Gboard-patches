@@ -48,7 +48,7 @@ class GboardSettingsHomepagePatchContractTest {
         assertEquals(
             listOf(TARGET_VERSION),
             settings.single().getAsJsonObject("compatiblePackages")
-                .getAsJsonArray("com.google.android.inputmethod.latin")
+                .getAsJsonArray("com.akshaykadam.pixelboard")
                 .map { it.asString },
         )
 

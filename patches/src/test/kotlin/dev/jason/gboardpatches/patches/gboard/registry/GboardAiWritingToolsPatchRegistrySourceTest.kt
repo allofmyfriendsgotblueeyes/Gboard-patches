@@ -96,7 +96,7 @@ class GboardAiWritingToolsPatchRegistrySourceTest {
         assertEquals(
             listOf("18.5.4.993608717-release-arm64-v8a"),
             writingTools.getAsJsonObject("compatiblePackages")
-                .getAsJsonArray("com.google.android.inputmethod.latin")
+                .getAsJsonArray("com.akshaykadam.pixelboard")
                 .map { version -> version.asString },
         )
 

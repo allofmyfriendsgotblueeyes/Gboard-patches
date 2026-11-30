@@ -56,7 +56,7 @@ class GboardLongPressQuickActionsPatchContractTest {
         assertEquals(
             listOf("18.5.4.993608717-release-arm64-v8a"),
             row.getAsJsonObject("compatiblePackages")
-                .getAsJsonArray("com.google.android.inputmethod.latin")
+                .getAsJsonArray("com.akshaykadam.pixelboard")
                 .map { it.asString },
         )
     }

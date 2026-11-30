@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="DEV" android:requiredSplitTypes="base__density" android:splitTypes="" coreApp="true" package="com.google.android.inputmethod.latin" platformBuildVersionCode="37" platformBuildVersionName="DEV">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="DEV" android:requiredSplitTypes="base__density" android:splitTypes="" coreApp="true" package="com.akshaykadam.pixelboard" platformBuildVersionCode="37" platformBuildVersionName="DEV">
     <original-package android:name="com.android.inputmethod.latin"/>
     <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:smallScreens="true"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
@@ -128,7 +128,7 @@
         </activity>
         <meta-data android:name="android.content.APP_RESTRICTIONS" android:resource="@xml/APKTOOL_RENAMED_0x7f170001"/>
         <activity android:configChanges="keyboard|keyboardHidden" android:exported="true" android:label="@string/APKTOOL_RENAMED_0x7f140c9c" android:name="com.google.android.apps.inputmethod.latin.preference.SettingsActivity" android:taskAffinity="com.google.android.apps.inputmethod.latin.preference.SettingsActivity" android:theme="@style/APKTOOL_RENAMED_0x7f150433"/>
-        <provider android:authorities="com.google.android.inputmethod.latin" android:exported="true" android:grantUriPermissions="true" android:multiprocess="false" android:name="com.google.android.apps.inputmethod.latin.preference.SettingsSearchIndexablesProvider" android:permission="android.permission.READ_SEARCH_INDEXABLES">
+        <provider android:authorities="com.akshaykadam.pixelboard" android:exported="true" android:grantUriPermissions="true" android:multiprocess="false" android:name="com.google.android.apps.inputmethod.latin.preference.SettingsSearchIndexablesProvider" android:permission="android.permission.READ_SEARCH_INDEXABLES">
             <intent-filter>
                 <action android:name="android.content.action.SEARCH_INDEXABLES_PROVIDER"/>
             </intent-filter>

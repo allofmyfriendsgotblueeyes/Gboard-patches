@@ -34,7 +34,7 @@ public final class GboardKeyboardPreviewControllerIconTest {
         GboardKeyboardPreviewController controller = new GboardKeyboardPreviewController(
                 activity, () -> {
                     targetLookups.incrementAndGet();
-                    return List.of("com.google.android.inputmethod.latin");
+                    return List.of("com.akshaykadam.pixelboard");
                 }, null, null, 0xff334455, 0xff112233);
 
         assertLocalKeyboardGlyph(activity, loadIcon(controller));

@@ -101,7 +101,7 @@ class GboardAdvancedVoicePatchContractTest {
     }
 
     private companion object {
-        const val GBOARD_PACKAGE = "com.google.android.inputmethod.latin"
+        const val GBOARD_PACKAGE = "com.akshaykadam.pixelboard"
         const val GBOARD_VERSION = "18.5.4.993608717-release-arm64-v8a"
     }
 }

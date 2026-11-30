@@ -98,7 +98,7 @@ class GboardSignatureBypassPatchContractTest {
     }
 
     private companion object {
-        const val GBOARD_PACKAGE = "com.google.android.inputmethod.latin"
+        const val GBOARD_PACKAGE = "com.akshaykadam.pixelboard"
         const val TARGET_VERSION = "18.5.4.993608717-release-arm64-v8a"
         const val SIGNATURE_BYPASS_DESCRIPTION =
             "攔截 Gboard 的簽章白名單檢查並強制通過\n" +

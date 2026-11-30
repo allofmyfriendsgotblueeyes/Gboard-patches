@@ -19,7 +19,7 @@ import java.util.Locale;
  * one that no longer matches, and is reported as unsupported.
  */
 public final class GboardPackageIdentity {
-    public static final String OFFICIAL_PACKAGE = "com.google.android.inputmethod.latin";
+    public static final String OFFICIAL_PACKAGE = "com.akshaykadam.pixelboard";
     public static final String IDENTITY_META_DATA_NAME =
             "dev.jason.gboardpatches.package_identity";
     static final String IDENTITY_PREFIX = "sha256:";

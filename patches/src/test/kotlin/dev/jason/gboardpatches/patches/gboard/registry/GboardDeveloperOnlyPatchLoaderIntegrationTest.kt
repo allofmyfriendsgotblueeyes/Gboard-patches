@@ -348,7 +348,7 @@ class GboardDeveloperOnlyPatchLoaderIntegrationTest {
     private companion object {
         const val GENERATED_PACKAGE =
             "dev.jason.gboardpatches.patches.gboard.shared.generated"
-        const val EXTERNAL_PACKAGE = "com.google.android.inputmethod.latin"
+        const val EXTERNAL_PACKAGE = "com.akshaykadam.pixelboard"
         const val EXTERNAL_SIGNATURE =
             "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
         const val EXTERNAL_VERSION = "18.0.3.123456789-release-arm64-v8a"

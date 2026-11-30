@@ -336,7 +336,7 @@ class GboardGrammarCheckerPatchContractTest {
     }
 
     private companion object {
-        const val GBOARD_PACKAGE = "com.google.android.inputmethod.latin"
+        const val GBOARD_PACKAGE = "com.akshaykadam.pixelboard"
         const val GRAMMAR_FLAG = "enable_grammar_checker"
         const val GRAMMAR_MARKER = "dev.jason.gboardpatches.feature.grammar_checker"
         const val TARGET_VERSION = "18.5.4.993608717-release-arm64-v8a"

@@ -111,7 +111,7 @@ class GboardLatinGlobePatchContractTest {
     }
 
     private companion object {
-        const val GBOARD_PACKAGE = "com.google.android.inputmethod.latin"
+        const val GBOARD_PACKAGE = "com.akshaykadam.pixelboard"
         const val TARGET_VERSION = "18.5.4.993608717-release-arm64-v8a"
         const val LATIN_GLOBE_DESCRIPTION =
             "新增英文鍵盤地球鍵忽略時間覆寫，可獨立控制輸入後切語言延遲\n" +

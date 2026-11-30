@@ -40,7 +40,7 @@ class GboardLanFtpServerPatchContractTest {
 
         val compatibility = checkNotNull(patch.compatibility).single()
         assertSame(COMPATIBILITY_GBOARD, compatibility)
-        assertEquals("com.google.android.inputmethod.latin", compatibility.packageName)
+        assertEquals("com.akshaykadam.pixelboard", compatibility.packageName)
         assertEquals(
             listOf("18.5.4.993608717-release-arm64-v8a"),
             compatibility.targets.map { target -> target.version },

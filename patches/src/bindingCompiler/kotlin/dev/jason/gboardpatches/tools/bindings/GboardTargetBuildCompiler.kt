@@ -421,7 +421,7 @@ object GboardTargetBuildCompiler {
     )
 
     private val GSON = GsonBuilder().disableHtmlEscaping().serializeNulls().create()
-    private const val GBOARD_PACKAGE_NAME = "com.google.android.inputmethod.latin"
+    private const val GBOARD_PACKAGE_NAME = "com.akshaykadam.pixelboard"
     private val DEFAULT_ARTIFACT_IDENTITY = GboardArtifactIdentity(
         packageName = GBOARD_PACKAGE_NAME,
         apkFileType = "APK",

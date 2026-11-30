@@ -213,7 +213,7 @@ class GboardLanFtpManifestPatchTest {
         (0 until length).map(::item)
 
     private companion object {
-        const val SOURCE_PACKAGE = "com.google.android.inputmethod.latin"
+        const val SOURCE_PACKAGE = "com.akshaykadam.pixelboard"
         const val FINAL_PACKAGE = "dev.jason.com.google.android.inputmethod.latin"
         const val MANIFEST_FIXTURE =
             "/gboard/18.5.3/packagerename/AndroidManifest.xml"
